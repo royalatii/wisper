@@ -1,0 +1,11 @@
+# Media is large: keep it out of git, but keep the folders.
+input/*
+transcripts/*
+output/*
+!input/.gitkeep
+!transcripts/.gitkeep
+!output/.gitkeep
+
+# HyperFrames working files
+motion/.hyperframes/
+motion/renders/
